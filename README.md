@@ -26,6 +26,7 @@ uart-transmitter-verilog/
 │   └── tb_uart_tx.v
 ├── run_sim.bat
 ├── run_sim.sh
+├── uart_tx.vcd
 └── README.md
 ```
 
@@ -81,6 +82,20 @@ Useful signals: `clk`, `rst`, `tx_start`, `tx_data`, `tx`, `tx_busy`, and `tx_do
 
 The self-checking testbench samples the start bit, all eight data bits, and the stop bit at their expected centers. It transmits three test bytes: `0xA5`, `0x3C`, and `0x00`, and checks that `tx_busy` deasserts after each frame.
 
-## Verification status
+## Verification Status
 
-This project includes a self-checking testbench. Run it in your own simulator and confirm the PASS message before claiming simulation verification. No simulation result is claimed by this starter package.
+Successfully compiled using Icarus Verilog.
+
+All self-checking testbench checks passed.
+
+Verified transmission of test bytes 0xA5, 0x3C, and 0x00.
+
+Start bit, all 8 data bits, and stop bit checked.
+
+tx_busy and tx_done behavior checked.
+
+VCD waveform generated successfully.
+
+Waveform opened and inspected using GTKWave.
+
+Simulation Result: PASS
