@@ -84,18 +84,12 @@ The self-checking testbench samples the start bit, all eight data bits, and the 
 
 ## Verification Status
 
-Successfully compiled using Icarus Verilog.
+- Successfully compiled using Icarus Verilog.
+- All self-checking testbench checks passed.
+- Verified transmission of test bytes `0xA5`, `0x3C`, and `0x00`.
+- Start bit, all 8 data bits, and stop bit checked.
+- `tx_busy` and `tx_done` behavior checked.
+- VCD waveform generated successfully.
+- Waveform opened and inspected using GTKWave.
 
-All self-checking testbench checks passed.
-
-Verified transmission of test bytes 0xA5, 0x3C, and 0x00.
-
-Start bit, all 8 data bits, and stop bit checked.
-
-tx_busy and tx_done behavior checked.
-
-VCD waveform generated successfully.
-
-Waveform opened and inspected using GTKWave.
-
-Simulation Result: PASS
+**Simulation Result: PASS**
